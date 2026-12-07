@@ -58,7 +58,7 @@ The root directory contains the complete InternVLA-N1-DualVLN base model. The `a
 Install the InterEvoNav framework and InternNav runtime from the project repository, then point the model configuration to this directory and the adapter configuration to `adapter/`.
 
 ```bash
-git clone https://github.com/fengnian123/InterEvoNav.git
+git clone https://github.com/fengnian123/InterEvoNav-Code.git
 cd InterEvoNav
 python -m pip install -e framework
 ```
@@ -79,7 +79,7 @@ adapter:    /path/to/InterEvoNav-Qwen2.5-VL/adapter
 
 ## Resources
 
-- InterEvoNav code: https://github.com/fengnian123/InterEvoNav
+- InterEvoNav code: https://github.com/fengnian123/InterEvoNav-Code
 - InternNav: https://github.com/InternRobotics/InternNav
 - Base model: https://huggingface.co/InternRobotics/InternVLA-N1-DualVLN
 

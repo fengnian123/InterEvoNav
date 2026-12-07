@@ -1,0 +1,37 @@
+{
+  "adapter": "checkpoint-0040",
+  "adapter_config_sha256": "bc505c1bd1ef92aa05a6e8f69812bd22adbf65f575acfe9657c5a814320e30d3",
+  "adapter_weights_sha256": "e974db24b58d537282679201c9dead5e2497be249a2aba70ae9b2e0cb0735583",
+  "base_config_sha256": "1fb077026fda624941d0bd7f426a567c7fc8e8ef187face2293da5e68910aa0a",
+  "base_index_sha256": "da61b859ff81b93a63960d63acf17ec7396f38e8e334ef834e768e80c10119e4",
+  "base_model": "InternVLA-N1-DualVLN",
+  "N_task": 100,
+  "evaluation": {
+    "max_new_tokens": 1024,
+    "max_steps": 500,
+    "memory_enabled": false,
+    "num_history": 8,
+    "prompt_style": "internvla",
+    "success_distance_m": 3.0
+  },
+  "P_func_threshold": 75.0,
+  "scenes": [
+    "2azQ1b91cZZ",
+    "8194nk5LbLH",
+    "EU6Fwq7SyZv",
+    "QUCTc6BB5sX",
+    "TbHJrupSAjP",
+    "X7HyMhZNoso",
+    "Z6MFQCViBuw",
+    "oLBMNvg9in8",
+    "pLe4wQe7qrG",
+    "x8F5xyUWy9e",
+    "zsNo4HB9uLZ"
+  ],
+  "schema_version": 1,
+  "seeds": [
+    20261123,
+    20261124,
+    20261125
+  ]
+}

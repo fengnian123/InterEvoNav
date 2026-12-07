@@ -18,7 +18,6 @@ InterEvoNav is a vision-language navigation model for interactive embodied agent
 
 - Complete 16.77 GB base weights for direct offline deployment.
 - Sixteen portable SafeTensors shards, each below 1.2 GB, for broad hosting compatibility.
-- OpenI-ready 200 MB transport chunks with one-command model assembly and checksum verification.
 - InterEvoNav `checkpoint-0040` LoRA adapter for the released navigation policy.
 - Supports instruction-following navigation, recovery from reached states, user intervention, and persistent experience updates.
 - Versioned policy and experience workflow with verification, compatibility checks, retention, and rollback.
@@ -28,11 +27,9 @@ InterEvoNav is a vision-language navigation model for interactive embodied agent
 
 ```text
 InterEvoNav/
-├── model-00001-of-00016.safetensors.part-000
-├── model-00001-of-00016.safetensors.part-001
-├── model-00001-of-00016.safetensors.part-002
+├── model-00001-of-00016.safetensors
 ├── ...
-├── model-00016-of-00016.safetensors.part-000
+├── model-00016-of-00016.safetensors
 ├── model.safetensors.index.json
 ├── config.json
 ├── tokenizer_config.json
@@ -42,20 +39,7 @@ InterEvoNav/
     └── adapter_config.json
 ```
 
-The root directory contains the complete InternVLA-N1-DualVLN base model in OpenI-friendly transport chunks. The `adapter/` directory contains the InterEvoNav policy adapter.
-
-## Assemble the model on OpenI
-
-Clone the repository with Git LFS, then run the included assembly command:
-
-```bash
-git lfs install
-git clone https://openi.pcl.ac.cn/mingjian/InterEvoNav.git
-cd InterEvoNav
-bash assemble_weights.sh
-```
-
-The script produces the sixteen standard SafeTensors shards expected by `model.safetensors.index.json` and verifies every assembled file against `SHA256SUMS`.
+The root directory contains the complete InternVLA-N1-DualVLN base model. The `adapter/` directory contains the InterEvoNav policy adapter.
 
 ## Model configuration
 
